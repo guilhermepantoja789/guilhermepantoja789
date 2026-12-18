@@ -1,104 +1,94 @@
 <h1 align="center">Guilherme Pantoja</h1>
 <p align="center">
-  <b>Backend engineer · Go first · Laravel when the product needs it</b><br>
+  <b>Software Engineer</b><br>
+  Web Platforms · Distributed Systems · Containers &amp; Developer Tooling<br>
   Software Engineering @ UFAM
 </p>
 
 <p align="center">
-  I build APIs and domain-heavy systems: real-time sync, fiscal, inventory, and back-office.<br>
-  Primary focus is <b>Go</b> (services, concurrency, tooling). I also ship products and ERPs in <b>Laravel / PHP</b>.
+  I build and operate software end-to-end — from web platforms and distributed back-office systems<br>
+  to self-hosted Docker tooling, protocol implementations, and containerized production infrastructure.
 </p>
 
 <p align="center">
   <a href="mailto:guilhermepantoja@icomp.ufam.edu.br"><img src="https://img.shields.io/badge/email-contact-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/guilherme-pantoja-martins-8244802b3/"><img src="https://img.shields.io/badge/linkedin-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
 </p>
 
 ---
 
-## What I focus on
+## Areas of focus
 
-| | |
+| Domain | Scope |
 |---|---|
-| **Go** | High-throughput APIs, WebSocket, offline→cloud sync, TUIs, networking and concurrency (`context`, worker pools, Kafka) |
-| **Laravel / PHP** | Back-office, multi-tenant apps, queues, fiscal (NFS-e / NFC-e), AR/AP, inventory, and ops dashboards |
-| **Infra** | Docker, Postgres, Redis, Traefik, observability |
+| **Web Platforms & Business Systems** | End-to-end web apps, multi-tenant SaaS, ERPs, real-time sync, native fiscal engines, and offline-first clients |
+| **Containers, Self-Hosting & Dev Tooling** | Docker managers and telemetry TUIs, self-hosted deployments, reverse proxies, tunnels, MCP servers, and CLI automation |
+| **Systems, Protocols & Security** | Networked servers (`RESP2`), authentication flows (`OIDC` / `OAuth 2.1`), concurrency, and web hardening tooling |
 
 ---
 
-## Recent work
+## Featured architecture
 
-### Flow Sistemas — POS + back-office (fuel / retail)
+### Flow Sistemas — Distributed POS & Back-Office Ecosystem
 
-Offline-first point-of-sale ecosystem with a cloud back-office.
+Offline-first point-of-sale and cloud back-office platform designed as a multi-service, event-driven system.
 
-- **Operational hub in Go** — PDV sync API (REST + WebSocket), outbox, events, and domain integration over Kafka/Redpanda
-- **Back-office in Laravel (PHP 8.4)** — microservices for tenant, people, catalog, inventory, fiscal, and finance behind Traefik
-- **Clients** — desktop POS (Tauri) and mobile satellite sharing the same contracts
-
-Typical stack: Go · Laravel · Postgres · Redis · Kafka · Docker
-
-### G2M Fiscal — fiscal SaaS / light ERP
-
-Multi-company platform for fiscal issuance and management (national NFS-e, NFC-e AM), commercial documents, inventory, finance, and POS.
-
-- Laravel 12 · Blade · Alpine · async queues · A1 certificate
-
-→ [g2mfiscal](https://github.com/guilhermepantoja789/g2mfiscal)
-
-### Construtec Obras — construction site diary (PWA)
-
-Web app for daily work logs and document control, deployed with Docker (Nginx + PHP-FPM + queue worker + Cloudflare Tunnel).
-
-→ [obras_construtec](https://github.com/guilhermepantoja789/obras_construtec)
+- **Real-time operational hub** — high-throughput ingestion and sync API (REST + WebSocket), Redis coordination, and Kafka event publishing (`Go`)
+- **Cloud back-office services** — 8 isolated domain microservices (multi-tenant auth, fiscal, finance, inventory, catalog, payments, automation, and core entities) sharing an internal core package behind Traefik (`Laravel / PHP 8.4`)
+- **Multi-platform clients** — offline-first desktop app (`Tauri / Rust + Vue / TypeScript`), mobile app (`Flutter`), and web back-office (`Nuxt / TypeScript`)
+- **Ops & environments** — containerized sandbox orchestration and deployment automation (`Docker · Python · Shell · HCL`)
 
 ---
 
-## Go — personal projects
+## Open-source & personal projects
 
-Tools and labs where I deepen the language (stdlib, concurrency, protocols, TUI).
+### Containers, Self-Hosting & Dev Tooling
 
-| Project | What it is |
-|---------|------------|
-| [**docker-tui**](https://github.com/guilhermepantoja789/docker-tui) | Bubble Tea TUI for container metrics and lifecycle; viewport-priority one-shot stats (scales to large fleets) |
-| [**mini-redis**](https://github.com/guilhermepantoja789/mini-redis) | In-memory key-value server compatible with `redis-cli` — RESP2, TTL, AOF, `go test -race` |
-| [**terminal-toolkit**](https://github.com/guilhermepantoja789/terminal-toolkit) | Shell utilities that make terminal work less painful |
-| **mini-dag-scheduler** *(in progress)* | DAG workflow orchestrator with cascading cancellation via `context` |
+| Project | Description | Technologies |
+|---|---|---|
+| [**chimera**](https://github.com/guilhermepantoja789/chimera) | Self-hosted Docker container manager with a Hub/Launchpad UI, local or **OIDC (PKCE)** auth, and full Compose, volumes, and networks operations | Go · Moby SDK · Next.js · TypeScript · SQLite |
+| [**docker-tui**](https://github.com/guilhermepantoja789/docker-tui) | Lightweight terminal UI for Docker telemetry and container lifecycle; viewport-priority one-shot stats built to scale across large fleets | Go · Bubble Tea · Docker API |
+| [**ankini**](https://github.com/guilhermepantoja789/ankini) | Remote **MCP** server with **OAuth 2.1 + Dynamic Client Registration** bridging headless Anki (`AnkiConnect`) to AI clients via Cloudflare Tunnel | Python · FastMCP · OAuth 2.1 · Docker |
+| [**terminal-toolkit**](https://github.com/guilhermepantoja789/terminal-toolkit) | Portable Linux/macOS CLI setup and shell workflow utilities, including a live GitHub Actions terminal dashboard | Shell · Lua |
 
 ```bash
 go install github.com/guilhermepantoja789/docker-tui/cmd/docker-tui@latest
 ```
 
+### Web Platforms & Business Systems
+
+| Project | Description | Technologies |
+|---|---|---|
+| [**g2mfiscal**](https://github.com/guilhermepantoja789/g2mfiscal) | Multi-company fiscal SaaS & light ERP featuring a **native NFC-e engine** built from scratch in PHP, national NFS-e issuance, XML NF-e import, A1 certificates, inventory, and finance | Laravel 12 · PHP · Blade · Alpine.js · Queues |
+| [**obras_construtec**](https://github.com/guilhermepantoja789/obras_construtec) | Construction site diary and document control PWA deployed with Nginx, PHP-FPM, queue workers, and Cloudflare Tunnel | Laravel 13 · Docker · Cloudflare Tunnel |
+| [**visor_financeiro**](https://github.com/guilhermepantoja789/visor_financeiro) | Personal finance, bank accounts, and investments tracker | Laravel · PHP · Blade |
+
+### Systems, Protocols & Security
+
+| Project | Description | Technologies |
+|---|---|---|
+| [**mini-redis**](https://github.com/guilhermepantoja789/mini-redis) | In-memory key-value server implementing **RESP2** (`redis-cli` compatible), active TTL eviction, and AOF persistence with `BGREWRITEAOF` | Go · TCP · RESP2 |
+| [**app-hardener**](https://github.com/guilhermepantoja789/app-hardener) | Web security posture & hardening assistant with structured control checklists, passive HTTP security-header inspection, and severity-tracked findings | Go · SQLite · React · TypeScript · Docker |
+
 ---
 
-## Laravel / PHP — still in the mix
-
-I keep shipping full business products in PHP: fiscal, multi-tenant, queues, Blade/Alpine.
-
-- [g2mfiscal](https://github.com/guilhermepantoja789/g2mfiscal) — fiscal SaaS issuance & management  
-- [obras_construtec](https://github.com/guilhermepantoja789/obras_construtec) — construction diary / PWA  
-- [visor_financeiro](https://github.com/guilhermepantoja789/visor_financeiro) — personal spending and investments tracker  
-
----
-
-## Stack
+## Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
 </p>
 
 <details>
-<summary>Also in the toolbox</summary>
+<summary>More technologies I work with</summary>
 
-Bubble Tea · Alpine.js · Blade · Nuxt (consumer) · Tauri/Rust (POS client) · GitHub Actions · Traefik
+Next.js · React · Vue / Nuxt · Tailwind CSS · Alpine.js · Blade · Rust / Tauri · Flutter · Python · SQLite · Bubble Tea · OAuth 2.1 / OIDC · Traefik · Nginx · Cloudflare Tunnels · GitHub Actions
 
 </details>
 
