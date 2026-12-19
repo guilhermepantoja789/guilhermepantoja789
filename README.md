@@ -7,7 +7,7 @@
 
 <p align="center">
   I build and operate software end-to-end — from web platforms and distributed back-office systems<br>
-  to self-hosted Docker tooling, protocol implementations, and containerized production infrastructure.
+  to self-hosted Docker tooling, protocol implementations, and agentic, AI-assisted engineering workflows.
 </p>
 
 <p align="center">
@@ -22,8 +22,9 @@
 | Domain | Scope |
 |---|---|
 | **Web Platforms & Business Systems** | End-to-end web apps, multi-tenant SaaS, ERPs, real-time sync, native fiscal engines, and offline-first clients |
-| **Containers, Self-Hosting & Dev Tooling** | Docker managers and telemetry TUIs, self-hosted deployments, reverse proxies, tunnels, MCP servers, and CLI automation |
+| **Containers, Self-Hosting & Dev Tooling** | Docker managers and telemetry TUIs, self-hosted deployments, reverse proxies, tunnels, and CLI automation |
 | **Systems, Protocols & Security** | Networked servers (`RESP2`), authentication flows (`OIDC` / `OAuth 2.1`), concurrency, and web hardening tooling |
+| **AI-Assisted & Agentic Engineering** | Agentic development workflows, MCP tool integrations, spec- and contract-driven iteration, and automated verification |
 
 ---
 
@@ -88,7 +89,7 @@ go install github.com/guilhermepantoja789/docker-tui/cmd/docker-tui@latest
 <details>
 <summary>More technologies I work with</summary>
 
-Next.js · React · Vue / Nuxt · Tailwind CSS · Alpine.js · Blade · Rust / Tauri · Flutter · Python · SQLite · Bubble Tea · OAuth 2.1 / OIDC · Traefik · Nginx · Cloudflare Tunnels · GitHub Actions
+Next.js · React · Vue / Nuxt · Tailwind CSS · Alpine.js · Blade · Rust / Tauri · Flutter · Python · SQLite · Bubble Tea · MCP · OAuth 2.1 / OIDC · Traefik · Nginx · Cloudflare Tunnels · GitHub Actions
 
 </details>
 
