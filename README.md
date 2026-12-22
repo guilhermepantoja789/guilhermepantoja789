@@ -60,6 +60,7 @@ go install github.com/guilhermepantoja789/docker-tui/cmd/docker-tui@latest
 
 | Project | Description | Technologies |
 |---|---|---|
+| [**apnutri**](https://github.com/guilhermepantoja789/apnutri) | Offline-first clinical nutrition platform & PWA featuring **grounded AI meal planning** (LGPD PII stripping, allergy guards), **BLE** bioimpedance scale integration, unified PWA/WhatsApp flow automation, and `AES-256-GCM` hardened self-hosting | Next.js 15 · TypeScript · Prisma · PostgreSQL · BullMQ · Docker |
 | [**g2mfiscal**](https://github.com/guilhermepantoja789/g2mfiscal) | Multi-company fiscal SaaS & light ERP featuring a **native NFC-e engine** built from scratch in PHP, national NFS-e issuance, XML NF-e import, A1 certificates, inventory, and finance | Laravel 12 · PHP · Blade · Alpine.js · Queues |
 | [**obras_construtec**](https://github.com/guilhermepantoja789/obras_construtec) | Construction site diary and document control PWA deployed with Nginx, PHP-FPM, queue workers, and Cloudflare Tunnel | Laravel 13 · Docker · Cloudflare Tunnel |
 | [**visor_financeiro**](https://github.com/guilhermepantoja789/visor_financeiro) | Personal finance, bank accounts, and investments tracker | Laravel · PHP · Blade |
@@ -89,7 +90,7 @@ go install github.com/guilhermepantoja789/docker-tui/cmd/docker-tui@latest
 <details>
 <summary>More technologies I work with</summary>
 
-Next.js · React · Vue / Nuxt · Tailwind CSS · Alpine.js · Blade · Rust / Tauri · Flutter · Python · SQLite · Bubble Tea · MCP · OAuth 2.1 / OIDC · Traefik · Nginx · Cloudflare Tunnels · GitHub Actions
+Next.js · React · Vue / Nuxt · Tailwind CSS · Alpine.js · Blade · Prisma · BullMQ · Rust / Tauri · Flutter · Python · SQLite · Bubble Tea · MCP · OAuth 2.1 / OIDC · Traefik · Caddy · Nginx · Cloudflare Tunnels · GitHub Actions
 
 </details>
 
